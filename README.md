@@ -4,7 +4,7 @@ A full-stack web application that simulates real-life interviews using AI. Users
 
 ## Repository
 
-https://github.com/Alli-Sarmishta/PrepGenie
+https://github.com/srijabojja-07/PrepGenie
 
 ## Version
 
